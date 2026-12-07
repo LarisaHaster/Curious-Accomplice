@@ -123,6 +123,16 @@ class CuriousAccompliceSkillTester:
             self._add_result("Compatibility field", TestStatus.FAIL,
                              f"{len(compat)} characters exceeds the 500 limit", category)
 
+        claude_models = ["Fable 5.2", "Opus 5.5", "Sonnet 5.5", "Haiku 5.5", "Fable 5.1", "Fable 5",
+                         "Opus 5", "Sonnet 5", "Opus 4.8", "Opus 4.7", "Opus 4.6", "Haiku 4.5"]
+        for model in claude_models:
+            if re.search(rf"\b{re.escape(model)}(?![\d.]\d)", compat):
+                self._add_result(f"Claude model: {model}", TestStatus.PASS,
+                                 f"Support declared for Claude {model}", category)
+            else:
+                self._add_result(f"Claude model: {model}", TestStatus.WARN,
+                                 f"Missing Claude {model} in compatibility", category)
+
         gpt_models = ["6.2 Astra", "6.2 Sol", "6.1 Sol", "6.1 Terra", "6 Astra", "6 Sol", "6 Luna"]
         for model in gpt_models:
             if re.search(rf"(?<![\d.]){re.escape(model)}\b", compat):

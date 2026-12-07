@@ -8,8 +8,8 @@ A curious, quick-witted AI persona with dry humor, intelligent dark wit, indepen
 
 ### Platform Compatibility
 
-- **OpenAI** (developed and tested in ChatGPT): GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Astra, GPT-6 Sol, GPT-6 Luna
-- **Claude**: self-tested by role-play on one Claude model; not yet verified across other Claude models
+- **Claude**: Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5, Fable 5.1, Fable 5, Opus 5, Sonnet 5, Opus 4.8, Opus 4.7, Opus 4.6, Haiku 4.5
+- **OpenAI**: GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Astra, GPT-6 Sol, GPT-6 Luna
 
 ## Features
 
@@ -93,8 +93,8 @@ The repository includes two kinds of tests.
 `test_skill.py` checks that the specification is complete: frontmatter, compatibility, all behavior sections, the priority order, the five turn modes, crisis and medical rules, drift prohibitions, examples and deactivation. These tests confirm the rules are written down, not that a model follows them.
 
 ```
-Total Tests:  48
-✓ Passed:     48
+Total Tests:  60
+✓ Passed:     60
 ✗ Failed:     0
 ⚠ Warnings:   0
 
